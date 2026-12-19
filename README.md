@@ -1,0 +1,2 @@
+# cestiny
+České překlady her
