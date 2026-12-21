@@ -1,0 +1,58 @@
+name: Chyba v češtině
+description: Špatný nebo chybějící překlad, problém s instalací nebo pád hry
+title: "[Chyba] "
+body:
+  - type: dropdown
+    id: typ
+    attributes:
+      label: Co se děje?
+      options:
+        - Špatný nebo divný překlad
+        - Text zůstal anglicky
+        - Nejde nainstalovat / instalátor nenašel hru
+        - Hra s češtinou spadne nebo se nespustí
+        - Něco jiného
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Co se ve hře zobrazuje
+      description: Opiš text, jak ho vidíš (i anglický originál, pokud ho znáš). U pádu napiš, kdy přesně se to stane.
+    validations:
+      required: true
+  - type: input
+    id: spravne
+    attributes:
+      label: Jak by to mělo být
+      description: Nepovinné. Tvůj návrh správného znění.
+  - type: input
+    id: kde
+    attributes:
+      label: Kde ve hře
+      description: Mise, aplikace v mobilu (BuckMe, Snapmatic…), menu, rádio, náhodné setkání…
+  - type: dropdown
+    id: port
+    attributes:
+      label: Port / platforma
+      options:
+        - VODKA
+        - LARP
+        - Larp More Better
+        - VIctory
+        - darner
+        - JAXE
+        - Linux
+        - Jiný
+    validations:
+      required: true
+  - type: input
+    id: verze
+    attributes:
+      label: Verze češtiny
+      description: Najdeš ji v instalátoru nebo v souboru verze.txt (např. 20261221-1757).
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Nepovinné, ale hodně pomůže. Obrázek sem stačí přetáhnout.
