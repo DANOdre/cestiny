@@ -5,7 +5,9 @@ Neoficiální fanouškovské češtiny her, vyrobené programem [OmniLocalizer](
 ## Grand Theft Auto VI
 
 - Stažení a návod: [Čeština pro Grand Theft Auto VI](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046)
+- Porty: VODKA, LARP, Larp More Better, VIctory, darner, JAXE (Windows i Linux) a nativní linuxový PengVIn (kanál unstable).
 - Spoluautor: **Tnlrk** ([Tnlrk/GTA-6-CZ](https://github.com/Tnlrk/GTA-6-CZ)). Z jeho češtiny jsou převzaté zvukové popisky v titulcích, část oprav rodu a technické poznatky o hře. Díky!
+- Čeština pro PengVIn: postup s háčkem na hledání textů hry jako první ukázal **monej225** svým modem češtiny pro PengVIn (Reddit r/CZ_SK_Gaming). Díky! Náš mod je vlastní kód (zdroj je v balíčku, GPL-3.0), popis funkce hry je z [ViceHooku](https://github.com/0x000NULL/vicehook).
 
 ## Našli jste chybu?
 
