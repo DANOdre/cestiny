@@ -4,6 +4,11 @@ Neoficiální fanouškovské češtiny her, vyrobené programem [OmniLocalizer](
 
 ## Grand Theft Auto VI
 
+<img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/hra.jpg" width="49%" alt="Hra v češtině"> <img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/tlacitka.jpg" width="49%" alt="Tlačítka v češtině">
+<img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/menu.jpg" width="49%" alt="Hlavní menu v češtině"> <img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/prvni-spusteni.jpg" width="49%" alt="První spuštění v češtině">
+
+*Snímky jsou ze starší verze češtiny, některé texty se od té doby změnily.*
+
 - Stažení a návod: [Čeština pro Grand Theft Auto VI](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046)
 - Aktualizace: ve složce s češtinou stačí spustit `Aktualizovat_Cestinu.cmd` (Linux: `bash aktualizovat_cestinu.sh`). Stáhne jen nové texty, ověří je podle SHA-256 a nainstaluje je bez ptaní na složky. Programy se nestahují: když je potřeba nový instalátor, řekne vám, ať stáhnete celý zip.
 - Stav: mise a dialogy jsou zkontrolované po celých scénách (asi 145 tisíc řádků). Menu, mobil, hlášky kolemjdoucích a Snapmatic jsou přeložené a stejná kontrola je čeká v dalších verzích.
