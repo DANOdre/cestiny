@@ -1,0 +1,77 @@
+name: Oprava překladu
+description: Špatně přeložený, divný nebo nepřeložený text ve hře. Pomoz nám češtinu doladit.
+title: "[Oprava] "
+labels: ["oprava překladu"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Díky, že pomáháš! Celá hra je přeložená a zkontrolovaná tak dobře, jak to AI překlad zvládne, ale chyby v ní pořád jsou: špatný rod, pád, význam, který dává smysl jen v angličtině, nebo strojová věta. Každou opravu zkontrolujeme a dáme do další verze češtiny.
+
+        **Jedno hlášení = jeden text** (víc textů klidně pošli víc hlášeními, nebo je vypiš pod sebe).
+  - type: textarea
+    id: cesky
+    attributes:
+      label: Jak je to teď ve hře
+      description: Opiš český text přesně tak, jak ho vidíš. Podle něj ho v češtině najdeme.
+      placeholder: "Např.: Výborně, udělal jsi to!"
+    validations:
+      required: true
+  - type: textarea
+    id: spravne
+    attributes:
+      label: Jak by to mělo být
+      description: Tvůj návrh správného znění.
+      placeholder: "Např.: Výborně, udělala jsi to!"
+    validations:
+      required: true
+  - type: dropdown
+    id: proc
+    attributes:
+      label: Co je špatně
+      multiple: true
+      options:
+        - Špatný rod (mluví žena / muž)
+        - Špatný pád nebo gramatika
+        - Jiný význam, než má originál
+        - Zní to strojově / nepřirozeně
+        - Zůstalo to anglicky
+        - Překlep
+        - Tykání / vykání
+        - Něco jiného
+  - type: dropdown
+    id: kde
+    attributes:
+      label: Kde ve hře
+      options:
+        - Titulky v misi / rozhovor
+        - Úkol mise (žlutý text dole)
+        - Mobil (zprávy, aplikace, e-maily)
+        - Menu, nastavení, mapa
+        - Nápověda vlevo nahoře
+        - Obchod (oblečení, auta, zbraně)
+        - Kolemjdoucí / rádio / televize
+        - Snapmatic
+        - Jinde
+    validations:
+      required: true
+  - type: input
+    id: upresneni
+    attributes:
+      label: Upřesnění
+      description: Nepovinné. Název mise, kdo mluvil, jaká aplikace…
+  - type: input
+    id: anglicky
+    attributes:
+      label: Anglický originál
+      description: Nepovinné. Pokud ho znáš, hodně pomůže.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Nepovinné, ale nejvíc pomůže. Obrázek sem stačí přetáhnout.
+  - type: input
+    id: verze
+    attributes:
+      label: Verze češtiny
+      description: Nepovinné. Je v souboru verze.txt nebo aktualizace.txt ve složce s češtinou (např. 20261228-0300).
