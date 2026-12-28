@@ -2,6 +2,8 @@
 
 Neoficiální fanouškovské češtiny her, vyrobené programem [OmniLocalizer](https://github.com/DANOdre/OmniLocalizer). Nejsou od autorů her a autoři je neschválili. Soubory ke stažení i návod k instalaci jsou ve [vydáních](https://github.com/DANOdre/cestiny/releases).
 
+**Češtiny jsou zdarma.** Stahujte je jen odsud, z tohoto GitHubu. Pokud jste za ně někde platili nebo je máte odjinud, mohli jste dostat podvrh, třeba i s virem: smažte ho a stáhněte originál. Poskytují se tak, jak jsou, bez jakékoli záruky.
+
 ## Grand Theft Auto VI
 
 <img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/hra.jpg" width="49%" alt="Hra v češtině"> <img src="https://raw.githubusercontent.com/DANOdre/cestiny/main/obrazky/tlacitka.jpg" width="49%" alt="Tlačítka v češtině">
@@ -10,7 +12,7 @@ Neoficiální fanouškovské češtiny her, vyrobené programem [OmniLocalizer](
 *Snímky jsou ze starší verze češtiny, některé texty se od té doby změnily.*
 
 - Stažení a návod: [Čeština pro Grand Theft Auto VI](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046)
-- Aktualizace: ve složce s češtinou stačí spustit `Aktualizovat_Cestinu.cmd` (Linux: `bash aktualizovat_cestinu.sh`). Stáhne jen nové texty, ověří je podle SHA-256 a nainstaluje je bez ptaní na složky. Programy se nestahují: když je potřeba nový instalátor, řekne vám, ať stáhnete celý zip.
+- Aktualizace: ve složce s češtinou stačí spustit `Aktualizovat_Cestinu.cmd` (Linux: `bash aktualizovat_cestinu.sh`). Stáhne jen nové texty, ověří je podle SHA-256 a nainstaluje je bez ptaní na složky. Ukáže, co je nového. Programy se nestahují: když je potřeba nový instalátor, řekne vám, ať stáhnete celý zip.
 - Stav: celá hra je přeložená a prošla korekturou (mise, dialogy, menu, mobil, kolemjdoucí, Snapmatic i ostatní texty), dohromady přes 52 tisíc oprav.
 - Porty: VODKA, LARP, Larp More Better, Clancy (zatím nevyzkoušené ve hře), VIctory, darner, JAXE (Windows i Linux) a nativní linuxový PengVIn (verze 0.3.0 a novější).
 - Larp More Better: zip obsahuje zavaděč modů [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader) s opravou od [DarthPotato](https://github.com/0x000NULL/vicerpf-modloader/pull/1), instalátor ho použije jen u LMB.
