@@ -2,6 +2,8 @@
 
 **Krátce:** šlo o planý poplach. Soubor ale už v češtině není, od verze **20261229-1323** jsme ho úplně odstranili.
 
+Díky [Tnlrk](https://github.com/Tnlrk), který si toho všiml a dal nám vědět.
+
 ## Co to bylo
 
 Malý mod, který jsme do češtiny přidali 28. 12. 2026 (verze 20261228-0300). Instalátor ho dal do složky modů vedle češtiny. Dělal jen tohle:
