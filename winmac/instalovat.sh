@@ -59,11 +59,13 @@ mkdir -p "$MODY" || chyba "Složka $MODY nejde vytvořit."
 
 if [ -f "$MODY/cestina.dll" ] && cmp -s "$TADY/cestina.c" "$MODY/cestina.c"; then
   echo "Mod je aktuální."
-else
+elif (cd "$TADY" && shasum -a 256 -c --status cestina.sha256 2>/dev/null); then
+  cp "$TADY/cestina.dll" "$TMP/" || chyba "Mod nejde zkopírovat."
+else # hotový mod chybí, je poškozený, nebo nepatří k téhle verzi cestina.c
   command -v x86_64-w64-mingw32-gcc >/dev/null \
-    || chyba "Chybí překladač. Nainstalujte ho příkazem: brew install mingw-w64  (Homebrew je na https://brew.sh) a spusťte skript znovu."
+    || chyba "Hotový mod chybí nebo nesedí s cestina.sha256. Stáhněte celý repozitář znovu, nebo si nainstalujte překladač příkazem: brew install mingw-w64  (Homebrew je na https://brew.sh) a spusťte skript znovu."
   echo "Sestavuji mod..."
-  x86_64-w64-mingw32-gcc -O2 -shared -static -o "$TMP/cestina.dll" "$TADY/cestina.c" || chyba "Mod se nepodařilo sestavit."
+  x86_64-w64-mingw32-gcc -O2 -shared -static -s -Wl,--no-insert-timestamp,--image-base,0x180000000 -o "$TMP/cestina.dll" "$TADY/cestina.c" || chyba "Mod se nepodařilo sestavit."
 fi
 
 echo "Stahuji české texty (27 MB)..."
