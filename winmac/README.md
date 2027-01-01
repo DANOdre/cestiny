@@ -8,9 +8,31 @@ Vyzkoušeno 1. 1. 2027 na Apple M5, macOS 27.2.1, WinMac pod Rosettou 2 (výchoz
 
 Potřebujete WinMac, ve kterém už hra běží, a [Homebrew](https://brew.sh).
 
-1. Stáhněte `grand-theft-auto-vi-cestina.zip` z [vydání](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046) a rozbalte ho do složky Stažené (Downloads). Instalátor nespouštějte.
-2. Stáhněte do složky Stažené i [cestina.c](cestina.c) (tlačítko „Download raw file“).
+1. Stáhněte [celý repozitář jako zip](https://github.com/DANOdre/cestiny/archive/refs/heads/main.zip) a rozbalte ho do složky Stažené (Downloads).
+2. Zavřete hru i WinMac (Cmd+Q).
 3. V Terminálu spusťte:
+
+   ```sh
+   brew install mingw-w64
+   bash ~/Downloads/cestiny-main/winmac/instalovat.sh
+   ```
+
+4. Otevřete WinMac, spusťte hru a její jazyk nechte anglicky.
+
+[Skript](instalovat.sh) sestaví mod, stáhne texty z [vydání](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046), ověří je podle SHA-256 a zapíše složku s modem do nastavení WinMacu. Když už ve WinMacu složku modů máte, dá češtinu do ní.
+
+## Aktualizace a odinstalace
+
+Hra i WinMac musí být zavřené.
+
+- **Nové texty:** spusťte `instalovat.sh` znovu.
+- **Odinstalace:** `bash ~/Downloads/cestiny-main/winmac/instalovat.sh --odinstalovat`
+
+<details>
+<summary>Ruční instalace bez skriptu</summary>
+
+1. Stáhněte `grand-theft-auto-vi-cestina.zip` z [vydání](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046) a [cestina.c](cestina.c), zip rozbalte do složky Stažené. Instalátor v něm nespouštějte.
+2. V Terminálu spusťte:
 
    ```sh
    brew install mingw-w64
@@ -21,13 +43,11 @@ Potřebujete WinMac, ve kterém už hra běží, a [Homebrew](https://brew.sh).
    echo "$MODY"
    ```
 
-4. Zavřete hru. Ve WinMacu otevřete **All switches**, najděte `WINMAC_MODS_DIR` (**Mods folder**) a vložte cestu, kterou vypsal poslední příkaz.
-5. Spusťte hru a její jazyk nechte anglicky.
+3. Zavřete hru. Ve WinMacu otevřete **All switches**, najděte `WINMAC_MODS_DIR` (**Mods folder**) a vložte cestu, kterou vypsal poslední příkaz.
 
-## Aktualizace a odinstalace
+Vypnete ji smazáním téhle hodnoty.
 
-- **Nové texty:** stáhněte nový zip, zavřete hru a znovu zkopírujte `cestina.bin` (příkaz `cp` výše).
-- **Vypnutí:** ve WinMacu smažte hodnotu u **Mods folder**.
+</details>
 
 ## Když hra zůstane anglicky
 
