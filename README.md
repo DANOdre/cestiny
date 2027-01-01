@@ -15,6 +15,7 @@ Neoficiální fanouškovské češtiny her, vyrobené programem [OmniLocalizer](
 - Aktualizace: ve složce s češtinou stačí spustit `Aktualizovat_Cestinu.cmd` (Linux: `bash aktualizovat_cestinu.sh`). Stáhne jen nové texty, ověří je podle SHA-256 a nainstaluje je bez ptaní na složky. Ukáže, co je nového. Programy se nestahují: když je potřeba nový instalátor, řekne vám, ať stáhnete celý zip.
 - Stav: celá hra je přeložená a prošla korekturou (mise, dialogy, menu, mobil, kolemjdoucí, Snapmatic i ostatní texty), dohromady přes 52 tisíc oprav.
 - Porty: VODKA, Vodka Continued, LARP, Larp More Better, CNF 2.0, Clancy (zatím nevyzkoušené ve hře), VIctory, darner, Tequila, SHADDER, AURA, JAXE (Windows i Linux) a nativní linuxový PengVIn (verze 0.3.0 a novější).
+- Mac ([WinMac](https://github.com/sahib453/WinMac)): instalátor ho nezná, postup s malým modem je ve složce [winmac](winmac/README.md).
 - Larp More Better: zip obsahuje zavaděč modů [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader) s opravou od [DarthPotato](https://github.com/0x000NULL/vicerpf-modloader/pull/1), instalátor ho použije jen u LMB.
 - Zavaděč modů: pro ostatní porty je v zipu oficiální vicerpf-modloader v0.2.6, instalátor ho doplní a starší verzi vymění. S Vodkou 0.9.1 a 0.9.2 vyzkoušené (spuštění a úvod hry).
 - Spoluautor: **Tnlrk** ([Tnlrk/GTA-6-CZ](https://github.com/Tnlrk/GTA-6-CZ)). Z jeho češtiny jsou převzaté zvukové popisky v titulcích, část oprav rodu a technické poznatky o hře. Díky!

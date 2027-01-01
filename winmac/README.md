@@ -1,0 +1,65 @@
+# Čeština pro GTA VI na Macu (WinMac)
+
+Instalátor z balíčku [WinMac](https://github.com/sahib453/WinMac) nezná. Tenhle malý mod dělá totéž co mod pro PengVIn: když si hra řekne o anglický text, dostane český ze souboru `cestina.bin`. Archivy hry se nepřestavují ani nemění, takže stačí asi 27 MB místa.
+
+Vyzkoušeno 1. 1. 2027 na Apple M5, macOS 27.2.1, WinMac 0.1.22, hra 1.0.2.1: hra běží česky pod Rosettou 2 (výchozí) i v nativním ARM64 režimu (CrossArch). Mod je pro oba režimy stejný, při přepnutí není potřeba nic měnit. ARM64 s překladačem FEX vyzkoušený není.
+
+## Instalace
+
+Potřebujete WinMac, ve kterém už hra běží, a [Homebrew](https://brew.sh).
+
+1. Stáhněte [celý repozitář jako zip](https://github.com/DANOdre/cestiny/archive/refs/heads/main.zip) a rozbalte ho do složky Stažené (Downloads).
+2. Zavřete hru i WinMac (Cmd+Q).
+3. V Terminálu spusťte:
+
+   ```sh
+   brew install mingw-w64
+   bash ~/Downloads/cestiny-main/winmac/instalovat.sh
+   ```
+
+4. Otevřete WinMac, spusťte hru a její jazyk nechte anglicky.
+
+[Skript](instalovat.sh) sestaví mod, stáhne texty z [vydání](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046), ověří je podle SHA-256 a zapíše složku s modem do nastavení WinMacu. Když už ve WinMacu složku modů máte, dá češtinu do ní.
+
+## Aktualizace a odinstalace
+
+Hra i WinMac musí být zavřené.
+
+- **Nové texty:** spusťte `instalovat.sh` znovu.
+- **Odinstalace:** `bash ~/Downloads/cestiny-main/winmac/instalovat.sh --odinstalovat`
+
+<details>
+<summary>Ruční instalace bez skriptu</summary>
+
+1. Stáhněte `grand-theft-auto-vi-cestina.zip` z [vydání](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046) a [cestina.c](cestina.c), zip rozbalte do složky Stažené. Instalátor v něm nespouštějte.
+2. V Terminálu spusťte:
+
+   ```sh
+   brew install mingw-w64
+   MODY="$HOME/Library/Application Support/WinMac/mody"
+   mkdir -p "$MODY"
+   x86_64-w64-mingw32-gcc -O2 -shared -static -o "$MODY/cestina.dll" "$HOME/Downloads/cestina.c"
+   cp "$HOME/Downloads/grand-theft-auto-vi-cestina/pengvin/cestina/cestina.bin" "$MODY/"
+   echo "$MODY"
+   ```
+
+3. Zavřete hru. Ve WinMacu otevřete **All switches**, najděte `WINMAC_MODS_DIR` (**Mods folder**) a vložte cestu, kterou vypsal poslední příkaz.
+
+Vypnete ji smazáním téhle hodnoty.
+
+</details>
+
+## Když hra zůstane anglicky
+
+Podívejte se do `cestina.log` ve složce `mody`:
+
+| Co tam je | Co to znamená |
+|---|---|
+| soubor neexistuje | WinMac mod nenačetl: zkontrolujte, že je u **Mods folder** uložená cesta, a hru spusťte znovu |
+| `hra 1.0.2.1 v pameti nenalezena` | jiná verze hry, mod nic nezměnil |
+| `chybi cestina.bin` | soubor s texty není vedle `cestina.dll` |
+| `hacek nasazen` a `prvni cesky text predan hre` | všechno funguje |
+
+## Zdroj a licence
+
+`cestina.c` je port [modu pro PengVIn](https://github.com/DANOdre/cestiny/releases/tag/grand-theft-auto-vi-20261219-183046) (`pengvin/cestina/cestina.c` v balíčku) od DANOdre. Háček na `text_lookup` popsal [ViceHook](https://github.com/0x000NULL/vicehook) (MIT), pod PengVInem ho jako první ukázal monej225. Licence GPL-3.0-or-later, viz [LICENSE](LICENSE).
