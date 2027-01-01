@@ -2,7 +2,7 @@
 
 Instalátor z balíčku [WinMac](https://github.com/sahib453/WinMac) nezná. Tenhle malý mod dělá totéž co mod pro PengVIn: když si hra řekne o anglický text, dostane český ze souboru `cestina.bin`. Archivy hry se nepřestavují ani nemění, takže stačí asi 27 MB místa.
 
-Vyzkoušeno 1. 1. 2027 na Apple M5, macOS 27.2.1, WinMac pod Rosettou 2 (výchozí), hra 1.0.2.1: hra naběhla česky. Nativní ARM64 režim WinMacu vyzkoušený není.
+Vyzkoušeno 1. 1. 2027 na Apple M5, macOS 27.2.1, WinMac 0.1.22, hra 1.0.2.1: hra běží česky pod Rosettou 2 (výchozí) i v nativním ARM64 režimu (CrossArch). Mod je pro oba režimy stejný, při přepnutí není potřeba nic měnit. ARM64 s překladačem FEX vyzkoušený není.
 
 ## Instalace
 
